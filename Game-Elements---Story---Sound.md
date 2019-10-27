@@ -7,3 +7,5 @@
 [4. Prologue Text](https://drive.google.com/open?id=12STI72WvxXBRaArRNUMicllYOXIdyMh6)
 
 [5. Scope Creep Lines](https://drive.google.com/open?id=17v0IKaxH_ZvsgjktJJRPGQsczYUaBquT)
+
+[6. Audio Lines](https://drive.google.com/open?id=1F2aRzCnJqv4E5AFdS7yuuW5ytJueO3Ej)
